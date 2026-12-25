@@ -1,0 +1,9 @@
+test_exported_character_file (test_tools.CharacterTests.test_exported_character_file) ... ok
+test_get_character (test_tools.CharacterTests.test_get_character) ... ok
+test_list_characters (test_tools.CharacterTests.test_list_characters) ... ok
+test_unknown_character (test_tools.CharacterTests.test_unknown_character) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.024s
+
+OK

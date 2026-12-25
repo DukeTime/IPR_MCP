@@ -1,0 +1,17 @@
+Request: tools/list
+HTTP/1.1 200 OK
+date: Fri, 25 Dec 2026 20:45:07 GMT
+server: uvicorn
+content-type: application/json
+content-length: 871
+
+{"jsonrpc":"2.0","id":2,"result":{"tools":[{"description":"Показать имена персонажей из JSON-файлов в папке data.","inputSchema":{"properties":{},"type":"object","title":"list_charactersArguments"},"name":"list_characters","outputSchema":{"properties":{"result":{"title":"Result","type":"string"}},"required":["result"],"type":"object","title":"list_charactersOutput"}},{"description":"Вернуть основные данные листа персонажа по точному имени.","inputSchema":{"properties":{"character_name":{"title":"Character Name","type":"string"}},"required":["character_name"],"type":"object","title":"get_characterArguments"},"name":"get_character","outputSchema":{"properties":{"result":{"title":"Result","type":"string"}},"required":["result"],"type":"object","title":"get_characterOutput"}}]}}
+
+Request: get_character(character_name='Сестра Иоланда')
+HTTP/1.1 200 OK
+date: Fri, 25 Dec 2026 20:45:07 GMT
+server: uvicorn
+content-type: application/json
+content-length: 1041
+
+{"jsonrpc":"2.0","id":3,"result":{"content":[{"text":"{\n  \"name\": \"Сестра Иоланда\",\n  \"class\": \"Cleric\",\n  \"subclass\": \"Life Domain\",\n  \"level\": 3,\n  \"race\": \"Human\",\n  \"hp\": 24,\n  \"hp_max\": 24,\n  \"armor_class\": \"10+[DEX]\",\n  \"stats\": {\n    \"str\": 13,\n    \"dex\": 10,\n    \"con\": 14,\n    \"int\": 10,\n    \"wis\": 16,\n    \"cha\": 12\n  },\n  \"weapons\": [\n    \"Булава\",\n    \"Лёгкий арбалет\"\n  ],\n  \"prepared_spells\": []\n}","type":"text"}],"isError":false,"structuredContent":{"result":"{\n  \"name\": \"Сестра Иоланда\",\n  \"class\": \"Cleric\",\n  \"subclass\": \"Life Domain\",\n  \"level\": 3,\n  \"race\": \"Human\",\n  \"hp\": 24,\n  \"hp_max\": 24,\n  \"armor_class\": \"10+[DEX]\",\n  \"stats\": {\n    \"str\": 13,\n    \"dex\": 10,\n    \"con\": 14,\n    \"int\": 10,\n    \"wis\": 16,\n    \"cha\": 12\n  },\n  \"weapons\": [\n    \"Булава\",\n    \"Лёгкий арбалет\"\n  ],\n  \"prepared_spells\": []\n}"}}}
